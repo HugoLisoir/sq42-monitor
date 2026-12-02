@@ -395,11 +395,16 @@
       "build": "main-DalTjzDD.js",
       "first_seen": "2026-12-01T20:31:58.705612",
       "sha256": "bd6931f13bc472a89132030f642c02f920adf3e7e651640100495ef83784a2dc"
+    },
+    {
+      "build": "main-Dp532W1Q.js",
+      "first_seen": "2026-12-02T15:14:52.084368",
+      "sha256": "b837842e20c78341fde4d2cb12548c0f3ba33e44fbada4ac3dcc4785a3d8f196"
     }
   ],
-  "build_name": "main-DalTjzDD.js",
-  "checked_at": "2026-12-02T14:57:49.636616",
-  "main_sha256": "bd6931f13bc472a89132030f642c02f920adf3e7e651640100495ef83784a2dc",
+  "build_name": "main-Dp532W1Q.js",
+  "checked_at": "2026-12-02T15:14:52.084368",
+  "main_sha256": "b837842e20c78341fde4d2cb12548c0f3ba33e44fbada4ac3dcc4785a3d8f196",
   "namespaces": [
     "account",
     "accountDashboard",
