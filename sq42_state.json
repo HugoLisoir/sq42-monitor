@@ -1,5 +1,5 @@
 {
-  "artemis_route_status": 403,
+  "artemis_route_status": 404,
   "build_history": [
     {
       "build": "main-CAC3MW6M.js",
@@ -405,11 +405,16 @@
       "build": "main-C8qLSCih.js",
       "first_seen": "2026-12-02T16:20:18.365859",
       "sha256": "0a54404548be0d9ad817e22f97319878d2b497e9a2d01fffa3710ecab95cad5d"
+    },
+    {
+      "build": "main-B2z9jR15.js",
+      "first_seen": "2026-12-02T18:38:11.120791",
+      "sha256": "1229541119ed3638fe8f2ca6d653917ebd0e7086719337a241646de0e3eeef32"
     }
   ],
-  "build_name": "main-C8qLSCih.js",
-  "checked_at": "2026-12-02T18:18:00.482138",
-  "main_sha256": "0a54404548be0d9ad817e22f97319878d2b497e9a2d01fffa3710ecab95cad5d",
+  "build_name": "main-B2z9jR15.js",
+  "checked_at": "2026-12-02T18:38:11.120791",
+  "main_sha256": "1229541119ed3638fe8f2ca6d653917ebd0e7086719337a241646de0e3eeef32",
   "namespaces": [
     "account",
     "accountDashboard",
