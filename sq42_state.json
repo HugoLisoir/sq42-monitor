@@ -1,5 +1,5 @@
 {
-  "artemis_route_status": 403,
+  "artemis_route_status": 404,
   "build_history": [
     {
       "build": "main-CAC3MW6M.js",
@@ -418,7 +418,7 @@
     }
   ],
   "build_name": "main-DpAmPwaK.js",
-  "checked_at": "2026-12-03T18:51:50.574010",
+  "checked_at": "2026-12-03T18:59:44.683014",
   "main_sha256": "3130bf90426bd2f855512a663aacce6d748d9e3be8bfb69fd8ff578808acac0c",
   "namespaces": [
     "account",
