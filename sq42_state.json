@@ -420,11 +420,16 @@
       "build": "main--hgTucz1.js",
       "first_seen": "2026-12-04T14:44:32.172386",
       "sha256": "420e63cbfa07fb9d66cfe7ba76d6d62a478e8ccb6fe3e128381f3945ba691cb7"
+    },
+    {
+      "build": "main-DIqxwyK7.js",
+      "first_seen": "2026-12-09T19:24:06.951149",
+      "sha256": "5080ab31e9ad84be63b88b6b830de09823ad01d28113a99d809e01d1de19eb3a"
     }
   ],
-  "build_name": "main--hgTucz1.js",
-  "checked_at": "2026-12-09T19:15:26.130364",
-  "main_sha256": "420e63cbfa07fb9d66cfe7ba76d6d62a478e8ccb6fe3e128381f3945ba691cb7",
+  "build_name": "main-DIqxwyK7.js",
+  "checked_at": "2026-12-09T19:24:06.951149",
+  "main_sha256": "5080ab31e9ad84be63b88b6b830de09823ad01d28113a99d809e01d1de19eb3a",
   "namespaces": [
     "account",
     "accountDashboard",
