@@ -1,5 +1,5 @@
 {
-  "artemis_route_status": 403,
+  "artemis_route_status": 404,
   "build_history": [
     {
       "build": "main-CAC3MW6M.js",
@@ -433,7 +433,7 @@
     }
   ],
   "build_name": "main-BtPqOMvi.js",
-  "checked_at": "2026-12-15T08:48:06.252122",
+  "checked_at": "2026-12-15T08:56:07.350385",
   "main_sha256": "fa0697ff9738c3a7a9080dc986b9ba59a9a20471eeb7e74352f7d9446478457d",
   "namespaces": [
     "account",
