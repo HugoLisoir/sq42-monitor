@@ -1,5 +1,5 @@
 {
-  "artemis_route_status": 403,
+  "artemis_route_status": 404,
   "build_history": [
     {
       "build": "main-CAC3MW6M.js",
@@ -458,7 +458,7 @@
     }
   ],
   "build_name": "main-MYftID5W.js",
-  "checked_at": "2026-12-17T18:53:15.727305",
+  "checked_at": "2026-12-17T19:01:03.537358",
   "main_sha256": "0b09ee8673577dbc042025f8f8006289de312ef90cf2049c8e45aa0bb1d6808d",
   "namespaces": [
     "account",
