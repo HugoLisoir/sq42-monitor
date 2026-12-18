@@ -465,11 +465,16 @@
       "build": "main-D-JIQAJq.js",
       "first_seen": "2026-12-17T22:24:48.158357",
       "sha256": "5e3851b151544f6f4c6ada55745f870ba48c3cbb71177d0b4e680e4b10446b38"
+    },
+    {
+      "build": "main-phoypVU-.js",
+      "first_seen": "2026-12-18T16:24:01.611997",
+      "sha256": "bbd81f4720e76cc490e3242ad233c5ac3e97dd0e1ebe4056f5f09496234701e2"
     }
   ],
-  "build_name": "main-D-JIQAJq.js",
-  "checked_at": "2026-12-18T16:15:42.280227",
-  "main_sha256": "5e3851b151544f6f4c6ada55745f870ba48c3cbb71177d0b4e680e4b10446b38",
+  "build_name": "main-phoypVU-.js",
+  "checked_at": "2026-12-18T16:24:01.611997",
+  "main_sha256": "bbd81f4720e76cc490e3242ad233c5ac3e97dd0e1ebe4056f5f09496234701e2",
   "namespaces": [
     "account",
     "accountDashboard",
@@ -583,7 +588,6 @@
     "TyDestinationType",
     "TyDiscount",
     "TyDiscountFragment",
-    "TyEJ",
     "TyExpressCart",
     "TyExpressCartMutations",
     "TyExpressCheckoutAddressInput",
