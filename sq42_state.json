@@ -1,5 +1,5 @@
 {
-  "artemis_route_status": 403,
+  "artemis_route_status": 404,
   "build_history": [
     {
       "build": "main-CAC3MW6M.js",
@@ -478,7 +478,7 @@
     }
   ],
   "build_name": "main-uneDxE17.js",
-  "checked_at": "2026-12-22T12:54:48.633278",
+  "checked_at": "2026-12-22T13:05:44.211622",
   "main_sha256": "62a6b33abc8adbc0415f1540a1f23901975d35a48879f541042d91b0543ce285",
   "namespaces": [
     "account",
